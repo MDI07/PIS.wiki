@@ -1,1 +1,1 @@
-Welcome to the PIS wiki!
+Welcome to the Home wiki!
